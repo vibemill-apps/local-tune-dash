@@ -99,7 +99,7 @@ export default function LocalTunePage() {
   };
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-gray-950 via-indigo-950/30 to-gray-950 text-gray-200 font-mono antialiased flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen bg-gradient-to-br from-gray-950 via-indigo-950/30 to-gray-950 text-gray-100 font-mono antialiased flex flex-col items-center px-4 py-8">
       {/* Tight Header */}
       <header className="text-center mb-8">
         <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-indigo-500/20 border border-indigo-400/30 mb-3">
